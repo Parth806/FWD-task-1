@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Parth Kharkar</title>
+  <link rel="stylesheet" href="styles.css" />
+ 
+</head>
+<body>
+  <!-- Decorative gradient backdrop behind the header -->
+  <div class="bg-accent" aria-hidden="true"></div>
+
+  <!-- Header / Hero -->
+  <header class="site-header container">
+    <div class="hero">
+      <figure class="avatar-wrap">
+        <!-- Replace the src with your actual image path -->
+        <img src="d:\PF photo.jpg" class="avatar" alt="Portrait of Parth Kharkar" />
+        <figcaption class="sr-only">Profile photograph</figcaption>
+      </figure>
+
+      <div class="hero-body">
+        <h1 class="hero-title">Parth Kharkar</h1>
+        <p class="hero-subtitle">Front-End Developer · UI Engineer · Design Systems Enthusiast</p>
+
+        <p class="hero-blurb">
+          I build fast, elegant, and accessible web interfaces with a strong focus on clean code,
+          smooth animations, and pixel-perfect layouts. I love turning complex UI problems into
+          simple, delightful experiences.
+        </p>
+
+        <div class="cta">
+          <!-- Add your CV link in the href -->
+          <a class="btn btn-primary" href="#" role="button">Download CV</a>
+          <a class="btn btn-ghost" href="mailto:parthkharkar@example.com" role="button">Contact Me</a>
+        </div>
+
+        <ul class="social">
+          <li><a class="chip" href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="chip" href="#" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a class="chip" href="#" target="_blank" rel="noopener">Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <section aria-labelledby="about-heading" class="card section">
+      <h2 id="about-heading">About Me</h2>
+      <p>
+        I’m a front-end developer who enjoys crafting component-driven interfaces using
+        <strong>HTML</strong>, <strong>CSS/SCSS</strong>, and modern <strong>JavaScript</strong>.
+        I care deeply about <strong>accessibility</strong>, <strong>performance</strong>, and
+        <strong>clean architecture</strong> that scales in real-world projects.
+      </p>
+      <p>
+        My goal is to create UI that not only looks great but also feels intuitive and responsive
+        on every device. I love collaborating with designers and developers to bring ideas to life.
+      </p>
+
+      <h3 class="h6">Key Skills</h3>
+      <ul class="skills">
+        <li class="pill">Semantic HTML</li>
+        <li class="pill">Responsive CSS Grid/Flexbox</li>
+        <li class="pill">SCSS & Design Tokens</li>
+        <li class="pill">Accessibility (A11y)</li>
+        <li class="pill">Animations & Micro-interactions</li>
+        <li class="pill">Performance Optimization</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="highlights-heading" class="grid-2 section">
+      <article class="card">
+        <h3 id="highlights-heading" class="h6">Highlights</h3>
+        <ul class="list">
+          <li>Built and shipped reusable design system components used across multiple products.</li>
+          <li>Improved Core Web Vitals (LCP &amp; CLS) for three production web apps.</li>
+          <li>Guided teams on CSS architecture, scalable design patterns, and A11y best practices.</li>
+          <li>Implemented smooth, performant UI animations without sacrificing load time.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3 class="h6">Contact</h3>
+        <p>Email: <a href="mailto:parthkharkar@example.com">parthkharkar@example.com</a></p>
+        <p>Location: Vijayawada, India</p>
+        <p>
+          Open to: Front-end Developer roles, UI Engineering, Design Systems, and modern web projects.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © <span id="y"></span> Parth Kharkar — Crafted with HTML &amp; CSS
+  </footer>
+
+  <script>
+    // Small enhancement: update year, no framework needed
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

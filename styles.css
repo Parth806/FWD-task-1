@@ -1,0 +1,261 @@
+/* ==============================
+   Global Reset & Variables
+   ============================== */
+:root {
+  --bg: #0b0f19;
+  --surface: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.15);
+  --text: #eaeaf0;
+  --muted: #9aa0b4;
+  --primary: linear-gradient(135deg, #6ee7f9, #8b5cf6);
+  --accent: #6ee7f9;
+  --radius: 18px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: radial-gradient(circle at top, #111827 0%, #020617 60%);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* ==============================
+   Layout Utilities
+   ============================== */
+.container {
+  width: min(1100px, 90%);
+  margin-inline: auto;
+}
+
+.section {
+  margin-top: 3rem;
+}
+
+/* ==============================
+   Decorative Accent
+   ============================== */
+.bg-accent {
+  position: absolute;
+  inset: 0;
+  height: 420px;
+  background: radial-gradient(
+    circle at 20% 20%,
+    rgba(110, 231, 249, 0.25),
+    transparent 60%
+  );
+  z-index: -1;
+}
+
+/* ==============================
+   Header / Hero
+   ============================== */
+.site-header {
+  padding: 4rem 0 3rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.avatar-wrap {
+  width: 120px;
+  aspect-ratio: 1 / 1;
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid rgba(110, 231, 249, 0.5);
+  box-shadow: 0 0 30px rgba(110, 231, 249, 0.35);
+}
+
+.hero-title {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: 800;
+  margin: 0;
+  background: var(--primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+  margin-top: 0.3rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.hero-blurb {
+  margin-top: 1rem;
+  max-width: 650px;
+  color: #d1d5f0;
+}
+
+/* ==============================
+   Buttons
+   ============================== */
+.cta {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  padding: 0.65rem 1.3rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-primary {
+  color: #020617;
+  background: var(--primary);
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.4);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(139, 92, 246, 0.55);
+}
+
+.btn-ghost {
+  color: var(--accent);
+  border: 1px solid var(--border);
+  background: transparent;
+}
+
+.btn-ghost:hover {
+  background: rgba(110, 231, 249, 0.1);
+}
+
+/* ==============================
+   Social Chips
+   ============================== */
+.social {
+  display: flex;
+  gap: 0.7rem;
+  list-style: none;
+  padding: 0;
+  margin-top: 1.2rem;
+}
+
+.chip {
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: background 0.2s ease, border 0.2s ease;
+}
+
+.chip:hover {
+  background: rgba(110, 231, 249, 0.1);
+  border-color: var(--accent);
+}
+
+/* ==============================
+   Cards (Glassmorphism)
+   ============================== */
+.card {
+  background: var(--surface);
+  backdrop-filter: blur(15px);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  padding: 2rem;
+}
+
+/* ==============================
+   Typography
+   ============================== */
+h2 {
+  font-size: 1.7rem;
+  margin-bottom: 0.7rem;
+}
+
+.h6 {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  margin-bottom: 0.8rem;
+}
+
+/* ==============================
+   Skills Pills
+   ============================== */
+.skills {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.pill {
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+/* ==============================
+   Lists
+   ============================== */
+.list {
+  padding-left: 1.1rem;
+}
+
+.list li {
+  margin-bottom: 0.5rem;
+}
+
+/* ==============================
+   Grid
+   ============================== */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+/* ==============================
+   Footer
+   ============================== */
+.site-footer {
+  margin-top: 4rem;
+  padding: 2rem 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  border-top: 1px solid var(--border);
+}
+
+/* ==============================
+   Accessibility
+   ============================== */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
